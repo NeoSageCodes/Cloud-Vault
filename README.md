@@ -39,8 +39,8 @@
 You need [Node.js](https://nodejs.org) installed.
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone https://github.com/NeoSageCodes/Cloud-Vault.git
+cd cloud_vault
 npm install
 node server.js
 ```
