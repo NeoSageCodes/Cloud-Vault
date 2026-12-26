@@ -205,9 +205,17 @@ exports.stats = async (req, res) => {
 exports.createItem = async (req, res) => {
   try {
     const { title, type, content} = req.body;
-    const database = JSON.parse(await readDB())
-    const id = database.length + 1
+
+    const database = JSON.parse(await readDB());
+
+    const IDs = [];
+    database.forEach((item) => IDs.push(item.id) );
+    const id = Math.max(...IDs) + 1;
+    console.log("IDs", IDs);
+    console.log("id" , id);
+
     const item = { id: id, title: title, type: type, content: content };
+
     database.push(item)
 
     const data = JSON.stringify(database, null, 2)
