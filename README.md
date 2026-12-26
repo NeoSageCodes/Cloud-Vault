@@ -104,11 +104,6 @@ The server runs at **http://localhost:3000**. Start it from the project root so 
 | `404` | Item not found, or no items match the filter |
 | `500` | Server error |
 
-## 🚧 Known Limitations
-
-- Updating an item also adds a nested copy of it to `database.json`
-- New ids can repeat after an item has been deleted
-- Some partial or incomplete inputs are not validated correctly
 
 ---
 
